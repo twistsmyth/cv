@@ -7,13 +7,13 @@
    <!--- basic page needs
    ================================================== -->
    <meta charset="utf-8">
-	<title>Twistsmyth</title>
-	<meta name="description" content="">  
-	<meta name="author" content="">
+	<title>Sean Henning – Infrastructure Architect | Principal DevSecOps</title>
+	<meta name="description" content="Sean Henning – Infrastructure Architect and Principal DevSecOps engineer: Kubernetes, Azure, Infrastructure as Code, CI/CD and AI automation.">
+	<meta name="author" content="Sean Henning">
 
    <!-- mobile specific metas
    ================================================== -->
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 
  	<!-- CSS
    ================================================== -->
@@ -30,9 +30,27 @@
 	================================================== -->
 	<link rel="icon" type="image/png" href="favicon.png">
 
+   <!-- cleanup additions (small, layout-neutral) -->
+   <style>
+      .about-content .skills-list li span{line-height:1.6}
+      .about-content .skills-list li{padding-bottom:1rem}
+      .about-content .points{list-style:none;margin:6rem 0 3rem}
+      .about-content .points li{position:relative;padding-left:2rem;margin-bottom:1.2rem;line-height:1.6}
+      .about-content .points li::before{content:"\2022";position:absolute;left:0}
+      #resume .timeline-content ul{margin:0}
+      #resume .timeline-content li{position:relative;padding-left:2rem;margin-bottom:.8rem;font-family:inherit;font-size:inherit;line-height:inherit;color:inherit}
+      #resume .timeline-content li::before{content:"\2022";position:absolute;left:0}
+   </style>
+
 </head>
 
 <body id="top">
+
+	<!-- TAILORING GUIDE: edit the three <span> lines in #intro and the two "lead" paragraphs in #about per application.
+	     A) Infrastructure Architect: Infrastructure Architect | Kubernetes, Azure and Bare-Metal Platforms (stress design, migration, handover)
+	     B) DevSecOps: Principal DevSecOps | Secure CI/CD and Infrastructure as Code (stress GitLab CI, Azure DevOps, Terraform, security)
+	     C) AI Automation: DevSecOps and Automation | AI-Enabled Workflows (stress Hexaware aerospace and bank AI automation, Digitu) -->
+
 
 	<!-- header 
    ================================================== -->
@@ -54,13 +72,12 @@
 						<li><a class="smoothscroll"  href="#portfolio" title="">Portfolio</a></li>
 						<li><a class="smoothscroll"  href="#services" title="">Services</a></li>
 						<li><a href="auto.html" title="">Go Auto</a></li>					
-						<!--<li><a class="smoothscroll"  href="#footer" title="">Contact</a></li> -->
-                        <li><a href="mailto:twistsmyth@outlook.com" title="">Contact</a></li>						
+						<li><a class="smoothscroll" href="#contact" title="">Contact</a></li>						
 					</ul>
 				</nav>    		
    		</div> <!-- /top-bar --> 
 		<div class="intro-content-right"> 
-				  <a class="button stroke" href="auto.html" title="">Go Auto</a></span>		
+				  <a class="button stroke" href="auto.html" title="">Go Auto</a>		
 	   		</div> 
    		
    	</div> <!-- /row --> 		
@@ -83,9 +100,9 @@
 
 				<h5>I'm Sean Henning</h5>
 	   			<p class="intro-position">
-	   				<span>Infrastructre Architect</span>
-	   				<span>Principal Devsecops</span> 
-					<span>Automation Enthusiast</span>
+	   				<span>Infrastructure Architect</span>
+	   				<span>Principal DevSecOps</span>
+					<span>Automation</span>
 	   			</p>
 			    <div class="intro-content-down">   
 	   			  <a class="button stroke smoothscroll" href="#about" title="">More</a>
@@ -94,9 +111,9 @@
    	</div> <!-- /intro-content --> 
 
    	<ul class="intro-social">        
-         <li><a href="https://github.com/twistsmyth?tab=repositories"><i class="fa fa-github"></i></a></li>
-         <li><a href="https://www.linkedin.com/in/sean-henning-7418b852/"><i class="fa fa-linkedin"></i></a></li>
-         <li><a href="https://twitter.com/twistsmyth"><i class="fa fa-twitter"></i></a></li>
+         <li><a href="https://github.com/twistsmyth?tab=repositories" aria-label="GitHub"><i class="fa fa-github"></i></a></li>
+         <li><a href="https://www.linkedin.com/in/sean-henning-7418b852/" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a></li>
+         <li><a href="https://twitter.com/twistsmyth" aria-label="Twitter"><i class="fa fa-twitter"></i></a></li>
       </ul> <!-- /intro-social -->      	
 
    </section> <!-- /intro -->
@@ -115,9 +132,9 @@
 
    				<img src="images/profile-pic.png" alt="Profile Picture">
 				
-   				<p class="lead">I am a Confident, Loyal, Hardworking and Encouraging Team player with a high aptitude for technology. My Director Personality Type and Organizational traits allow for collaborative communication & natural leaderships roles.</p>
+   				<p class="lead">Infrastructure architect and Principal DevSecOps engineer with 25+ years of IT experience. I plan, implement, secure and hand over automated platforms on Azure and Kubernetes for brownfield and greenfield environments, including government platforms, using Infrastructure as Code (Terraform, Ansible, Helm) and CI/CD (GitLab CI, Azure DevOps, Jenkins).</p>
 				<br>
-   				<p class="lead">My ambitions and interests at the moment are focused on mostly mature cutting edge Technologies, for example: AI, VR, Blockchain and Business Gamification.</p>
+   				<p class="lead">I currently lead a team of 5 refining an Infrastructure as Code and AI automation project for a bank, and have delivered AI automation for an aerospace client. I also build AI-powered and decentralised applications.</p>
    			</div>  
 
    		</div>
@@ -128,123 +145,56 @@
         <div class="col-six tab-full">
 
    			<ul class="info-list">
-			    <li>
-   					<strong></strong>
-   					<span></span>
-   				</li>
    				<li>
-   					<strong>Fullname:</strong>
+   					<strong>Full Name:</strong>
    					<span>Sean Henning</span>
    				</li>
    				<li>
-   					<strong>Birth Date:</strong>
-   					<span>1981/01/03</span>
-   				</li>
-   				<li>
    					<strong>Job:</strong>
-   					<span>Infrastructure Architect, Principal Devsecops</span>
+   					<span>Infrastructure Architect, Principal DevSecOps</span>
    				</li>
    				<li>
    					<strong>Website:</strong>
    					<span>blocbit.org</span>
    				</li>
-   				<li>
-   					<strong>Email:</strong>
-   					<span>twistsmyth@blocbit.org</span>
-   				</li>
-
    			</ul> <!-- /info-list -->
 
    		</div>
 		<div class="col-six tab-full">
 
-			<ul class="skill-bars">
-				   <li>
-				   	<div class="progress percent90"><span>90%</span></div>
-				   	<strong>Troubleshooting</strong>
-				   </li>
-				   <li>
-				   	<div class="progress percent85"><span>85%</span></div>
-				   	<strong>Organisation</strong>
-				   </li>
-				   <li>
-				   	<div class="progress percent75"><span>75%</span></div>
-				   	<strong>Collaboration</strong>
-				   </li>
-				   <li>
-				   	<div class="progress percent85"><span>85%</span></div>
-				   	<strong>Communication</strong>
-				   </li>
-				   <li>
-
-				   	<div class="progress percent55"><span>55%</span></div>
-				   	<strong>Multi-tasking</strong>
-				   </li>
-      
-			</ul> <!-- /skill-bars -->		
+			<h3>Leadership and Collaboration</h3>
+			<ul class="points">
+				<li>Leading a team of 5 on an Infrastructure as Code and AI automation project.</li>
+				<li>Mentored across functional teams at Capgemini while implementing Infrastructure as Code, and shared knowledge as part of continuous improvement.</li>
+				<li>Documented processes, policies and procedures and trained colleagues in advanced scripting at Lightsail Education and Gravit8 / Yellowtail.</li>
+				<li>At Mobiquity / Hexaware, worked with allocated solutions architects to deliver documented, accepted solutions and hand over so the client could operate independently.</li>
+			</ul>		
    		</div>
 		<hr class="solid">
    		<div class="col-six tab-full">
 
    				<h3>Skills</h3>
-   			<p>we can all run... but how fast?</p>
+   			<p>Demonstrated across the roles below.</p>
 
-				<ul class="skill-bars">
-				   <li>
-				   	<div class="progress percent85"><span>85%</span></div>
-				   	<strong>YAML</strong>
-				   </li>
-				   <li>
-				   	<div class="progress percent85"><span>85%</span></div>
-				   	<strong>Powershell</strong>
-				   </li>
-				   <li>
-				   	<div class="progress percent85"><span>85%</span></div>
-				   	<strong>Bash</strong>
-				   </li>
-				   <li>
-				   	<div class="progress percent75"><span>75%</span></div>
-				   	<strong>Python</strong>
-				   </li>
-				   <li>
-
-				   	<div class="progress percent45"><span>65%</span></div>
-				   	<strong>AI</strong>
-				   </li>
-      
-				</ul> <!-- /skill-bars -->	
+				<ul class="info-list skills-list">
+				   <li><strong>Scripting and Languages</strong><span>Bash, PowerShell, Python, YAML, Go, PHP, Node.js, .NET, Flask</span></li>
+				   <li><strong>AI and Emerging</strong><span>AI automation, blockchain / distributed ledger</span></li>
+				   <li><strong>Security and Process</strong><span>Cloud security best practices, SSL/TLS, ITIL-aligned processes, SAFe Agile</span></li>
+				</ul> <!-- /skills-list -->	
 
    		</div>
 
    		<div class="col-six tab-full">
 
    			<h3>Tools</h3>
-   			<p>The most recent, theres never enough space.</p>
+   			<p>Grouped by category.</p>
 
-				<ul class="skill-bars">
-				   <li>
-				   	<div class="progress percent90"><span>90%</span></div>
-				   	<strong>Kubernetes</strong>
-				   </li>
-				   <li>
-				   	<div class="progress percent85"><span>85%</span></div>
-				   	<strong>Azure</strong>
-				   </li>
-				   <li>
-				   	<div class="progress percent85"><span>85%</span></div>
-				   	<strong>Helm</strong>
-				   </li>
-				   <li>
-				   	<div class="progress percent95"><span>95%</span></div>
-				   	<strong>Terraform</strong>
-				   </li>
-				   <li>
-
-				   	<div class="progress percent75"><span>75%</span></div>
-				   	<strong>Ansible</strong>
-				   </li>
-      
-				</ul> <!-- /skill-bars -->		
+				<ul class="info-list skills-list">
+				   <li><strong>Cloud and Platforms</strong><span>Azure, Kubernetes (including Rancher), Docker, Helm, Nginx, Traefik, bare-metal with cloud-backed backup</span></li>
+				   <li><strong>Infrastructure as Code</strong><span>Terraform, Ansible</span></li>
+				   <li><strong>CI/CD</strong><span>GitLab CI, Azure DevOps, Jenkins, Bitbucket Pipelines</span></li>
+				   <li><strong>Observability and Data</strong><span>Prometheus, Grafana, Elasticsearch, SQL, MongoDB</span></li>
+				</ul> <!-- /skills-list -->		
 
    		</div>
 		
@@ -270,7 +220,7 @@
    			<h5>Resume</h5>
    			<!--<h1>More of my credentials.</h1>-->
 
-   			<p class="lead">Lets dive a little deeper.</p>
+   			<p class="lead">Let’s dive a little deeper. Client details are confidential under NDA, and results vary by client and engagement.</p>
 
    		</div>   		
    	</div> <!-- /section-intro--> 
@@ -294,18 +244,15 @@
 					</div>
 
 					<div class="timeline-header">
-						<h3>Senior Site Reliability Engineer</h3>
-						<p>March 2025 - </p>
+						<h3>Team Lead – Infrastructure as Code and AI Automation Refinement</h3>
+						<p>November 2026 – Present · Team of 5</p>
 					</div>
 
 					<div class="timeline-content">
-						<h4>Capgemini</h4>
-						<p>Delivered an operational management transition with a focus on chain testing, ITIL-aligned process implementation, and automation. 
-						Work executed within a SAFe Agile framework using a DevOps approach to provide secure, scalable, and automated infrastructure for government platforms.
-					    As a Senior Site Reliability Engineer (SRE), I mentored across functional teams as we implemented Infrastructure as Code using Various Automation tools. 
-						My Team and I configured Kubernetes-based deployments with Helm and Docker, integrated GitLab CI pipelines, and enforced cloud security best practices.
-						We also contributed to fault-tolerant architecture and operational readiness through continuous improvement and knowledge sharing.
-						The platform is now in operational management with automated systems and secure infrastructure actively maintained.</p>
+						<h4>Bank (client confidential, NDA)</h4>
+						<ul>
+						<li>Leading a team of 5 refining an Infrastructure as Code and AI automation project for a bank.</li>
+						</ul>
 					</div>
 
 				</div> <!-- /timeline-block -->
@@ -317,17 +264,41 @@
 					</div>
 
 					<div class="timeline-header">
-						<h3>Principal Devsecops</h3>
-						<p>January 2022 - Feburary 2025</p>
+						<h3>Senior Site Reliability Engineer</h3>
+						<p>March 2025 – October 2026 · Team of 8+</p>
+					</div>
+
+					<div class="timeline-content">
+						<h4>Capgemini</h4>
+						<ul>
+						<li>Delivered an operational management transition covering chain testing, ITIL-aligned process implementation and automation, within a SAFe Agile framework, for government platforms.</li>
+						<li>Implemented Infrastructure as Code and configured Kubernetes-based deployments with Helm and Docker, integrated with GitLab CI pipelines.</li>
+						<li>Enforced cloud security best practices and contributed to fault-tolerant architecture and operational readiness.</li>
+						<li>Mentored across functional teams; the platform is now in operational management with automated, secure infrastructure.</li>
+						</ul>
+					</div>
+
+				</div> <!-- /timeline-block -->
+
+				<div class="timeline-block">
+
+					<div class="timeline-ico">
+						<i class="fa fa-briefcase"></i>
+					</div>
+
+					<div class="timeline-header">
+						<h3>Principal DevSecOps</h3>
+						<p>January 2022 – February 2025 · Team of 10+</p>
 					</div>
 
 					<div class="timeline-content">
 						<h4>Mobiquity / Hexaware</h4>
-						<p>My team and allocated solutions architects tackle Brownfields and Greenfields environments by planning, 
-							implementing, securing and refining an automated process. 
-							The contracts take roughly three months including reviewed and accepted documentation. 
-							After this time we have programmed ourself out of the process. 
-							Tech stacks are whatever the client has or wants however hexaware is an microsoft partner with operations and support specializing in predominantly azure</p>
+						<ul>
+						<li>With allocated solutions architects, planned, implemented, secured and refined automated processes for brownfield and greenfield client environments, mainly on Azure (Hexaware is a Microsoft partner).</li>
+						<li>Delivered each engagement in roughly three months, including reviewed and accepted documentation, then handed over so the client team could run it without us.</li>
+						<li>Worked on whichever technology stack the client had or wanted.</li>
+						<li>Delivered AI automation for an aerospace client.</li>
+						</ul>
 					</div>
 
 				</div> <!-- /timeline-block -->
@@ -339,15 +310,17 @@
 	   				</div>
 
 	   				<div class="timeline-header">
-	   					<h3>Infrastructre Architect</h3>
-	   					<p>June 2021 - December 2021</p>
+	   					<h3>Infrastructure Architect</h3>
+	   					<p>June 2021 – December 2021 · Team of 5+</p>
 	   				</div>
 
 	   				<div class="timeline-content">
 	   					<h4>Lightsail Education</h4>
-	   					<p>Designing, Developing, Refining and Implementing new git CI/CD solutions using Kubernetes (rancher), Azure Devops, Ansible, Azure, Attlassian, Docker, Helm - Nginx 
-						,Traefik, Elasticsearch / Grafana, Prometheus, SQL, Mongodb. High level scripting solutions outside and inside continuously automated container-based apps on majority baremetal 
-						 environments with cloud supported backup systems. Documenting all processes, policies and procedures and training advanced shell, bash, powershell, yaml,PHP, nodejs, json</p>
+	   					<ul>
+						<li>Designed, developed and implemented Git-based CI/CD solutions using Kubernetes (Rancher), Azure DevOps, Ansible, Azure, Docker and Helm.</li>
+						<li>Supported container-based applications on mostly bare-metal environments with cloud-backed backups, using Nginx, Traefik, Elasticsearch, Grafana, Prometheus, SQL and MongoDB.</li>
+						<li>Documented processes, policies and procedures, and trained staff in shell, Bash, PowerShell, YAML, PHP, Node.js and JSON.</li>
+						</ul>
 	   				</div>
 
 	   			</div> <!-- /timeline-block -->
@@ -359,16 +332,17 @@
 	   				</div>
 
 	   				<div class="timeline-header">
-	   					<h3>Dev Ops / Senior Dev Ops</h3>
-	   					<p>May 2021 - April 2019</p>
+	   					<h3>DevOps / Senior DevOps</h3>
+	   					<p>April 2019 – May 2021 · Team of 5+</p>
 	   				</div>
 
 	   				<div class="timeline-content">
-	   					<h4>Gravit8 / Yellowtail </h4>
-	   					<p>Continuously automating, deploying and maintaining container-based apps to cloud based Kubernetes environments. Documenting all processes, policies and procedures and training
-						   advanced shell, bash, powershell, yaml, python, dotnet, json.
-						   Designing, developing and Implementing new git CI/CD solutions using Kubernetes, Terraform, Azure, Azure Devops, Bitbucket-piplines, Jenkins, Docker, Helm - Nginx ,Traefik, Elasticsearch / Grafana, Prometheus, SQL, Mongodb, High level scripting
-                           </p>
+	   					<h4>Gravit8 / Yellowtail</h4>
+	   					<ul>
+						<li>Automated, deployed and maintained container-based applications on cloud-based Kubernetes environments.</li>
+						<li>Designed and implemented Git CI/CD solutions using Kubernetes, Terraform, Azure, Azure DevOps, Bitbucket Pipelines, Jenkins, Docker and Helm, with Nginx, Traefik, Elasticsearch, Grafana, Prometheus, SQL and MongoDB.</li>
+						<li>Documented processes and trained colleagues in shell, Bash, PowerShell, YAML, Python, .NET and JSON.</li>
+						</ul>
 	   				</div>
 
 	   			</div> <!-- /timeline-block -->
@@ -380,15 +354,17 @@
 	   				</div>
 
 	   				<div class="timeline-header">
-	   					<h3>Full Stack Developer/ Automation/ Security Consultant</h3>
-	   					<p>April 2019 - June 2016</p>
+	   					<h3>Full Stack Developer / Automation / Security Consultant</h3>
+	   					<p>June 2016 – April 2019</p>
 	   				</div>
 
 	   				<div class="timeline-content">
-	   					<h4>FreeLance</h4>
-	   					<p>Developing modern financial system solution software and assets utilizing javascript, php, go, docker, Python, ssl/tls database replication. Blockchain Technologies.
-						It Security ( Password security and replication, Advanced financial) cryptography solutions and decentralised frameworks with lemp//lamp stack, nodejs and python (+flask) automation.
-						Dev project management and solutions architecture, advanced shell, ubuntu & centos.</p>
+	   					<h4>Freelance</h4>
+	   					<ul>
+						<li>Developed financial-system software using JavaScript, PHP, Go, Docker and Python, including SSL/TLS and database replication.</li>
+						<li>Worked on blockchain technologies, cryptography-based security solutions and decentralised frameworks on LEMP/LAMP stacks, Node.js and Python (Flask) automation.</li>
+						<li>Handled project management and solutions architecture on Ubuntu and CentOS.</li>
+						</ul>
 	   				</div>
 
 	   			</div> <!-- /timeline-block -->
@@ -418,12 +394,12 @@
 	   				</div>
 
 	   				<div class="timeline-header">
-	   					<h3>Comptia </h3>
-	   					<p>2004 - 2005</p>
+	   					<h3>CompTIA</h3>
+	   					<p>2004 – 2005</p>
 	   				</div>
 
 	   				<div class="timeline-content">
-	   					<h4>A+, N+</h4>
+	   					<h4>A+, Network+</h4>
 	   					<p>Certificate</p>
 	   				</div>
 
@@ -437,11 +413,11 @@
 
 	   				<div class="timeline-header">
 	   					<h3>Torque I.T.</h3>
-	   					<p>2000-2001</p>
+	   					<p>2000 – 2001</p>
 	   				</div>
 
 	   				<div class="timeline-content">
-	   					<h4>MCP, MCSE </h4>
+	   					<h4>MCP, MCSE</h4>
 	   					<p>Certificate</p>
 	   				</div>
 
@@ -454,8 +430,8 @@
 	   				</div>
 
 	   				<div class="timeline-header">
-	   					<h3>Damelin Collage</h3>
-	   					<p>1999-2000</p>
+	   					<h3>Damelin College</h3>
+	   					<p>1999 – 2000</p>
 	   				</div>
 
 	   				<div class="timeline-content">
@@ -498,7 +474,7 @@
 
 	         	<div class="bgrid folio-item">
 	               <div class="item-wrap">
-	               	<img src="images/portfolio/liberty.jpg" alt="blocbit">
+	               	<img src="images/portfolio/liberty.jpg" alt="Blocbit – blockchain">
 	                  <a href="#modal-01" class="overlay">	                  	           
 	                     <div class="folio-item-table">
 	                     	<div class="folio-item-cell">
@@ -514,7 +490,7 @@
 
 	        		<div class="bgrid folio-item">
 	               <div class="item-wrap">
-	               	<img src="images/portfolio/ai.jpg" alt="digitu">
+	               	<img src="images/portfolio/ai.jpg" alt="Digitu – AI">
 	               	<a href="#modal-02" class="overlay">              		                  
 	                     <div class="folio-item-table">
 	                     	<div class="folio-item-cell">
@@ -526,85 +502,21 @@
 	                     </div>                    
 	                  </a>
 	               </div>
-	        		</div> <!-- /folio-item 
-
-	            <div class="bgrid folio-item">
-	               <div class="item-wrap">
-	               	<img src="images/portfolio/shutterbug.jpg"alt="shutterbug">
-	                  <a href="#modal-03" class="overlay">             		                  
-	                     <div class="folio-item-table">
-	                     	<div class="folio-item-cell">
-	                     		<h3 class="folio-title">Photos</h3>	     					    
-		     					    	<span class="folio-types">
-		     					       	  World
-		     					      </span>		     		
-		     					   </div> 	                      	
-	                     </div>                    
-	                  </a>
-	               </div>
-	        		</div> <!-- /folio-item 
-
-	            <div class="bgrid folio-item">
-	               <div class="item-wrap">
-	               	<img src="images/portfolio/beetle.jpg" alt="Beetle">
-	                  <a href="#modal-04" class="overlay">                  	                 
-	                     <div class="folio-item-table">
-	                     	<div class="folio-item-cell">
-	                     		<h3 class="folio-title">Beetle</h3>	     					    
-		     					    	<span class="folio-types">
-		     					       	  Branding
-		     					      </span>		     		
-		     					   </div>  	                      	
-	                     </div>                    
-	                  </a>
-	               </div>
-	        		</div> <!-- /folio-item    
-
-	        		<div class="bgrid folio-item">
-	               <div class="item-wrap">
-	               	<img src="images/portfolio/lighthouse.jpg" alt="Lighthouse">
-	                  <a href="#modal-05" class="overlay">             		                  
-	                     <div class="folio-item-table">
-	                     	<div class="folio-item-cell">
-	                     		<h3 class="folio-title">Lighthouse</h3>	     					    
-		     					    	<span class="folio-types">
-		     					       	  Web Development
-		     					      </span>		     		
-		     					   </div> 	                      	
-	                     </div>                    
-	                  </a>
-	               </div>
-	        		</div> <!-- /folio-item 
-
-	            <div class="bgrid folio-item">
-	               <div class="item-wrap">
-	               	<img src="images/portfolio/salad.jpg" alt="Salad">
-	                  <a href="#modal-06" class="overlay">
-	                     <div class="folio-item-table">
-	                     	<div class="folio-item-cell">
-	                     		<h3 class="folio-title">Salad</h3>	     					    
-		     					    	<span class="folio-types">
-		     					       	  Branding
-		     					      </span>		     		
-		     					   </div>	                      	
-	                     </div>                    
-	                  </a>
-	               </div>
-	        		</div> <!-- /folio-item -->   
+	        		</div> <!-- /folio-item -->
 
 	            <!-- modal popups - begin
 	            ============================================================= -->
 	            <div id="modal-01" class="popup-modal slider mfp-hide">	
 
 				     	<div class="media">
-				     		<img src="images/portfolio/modals/m-liberty.jpg" alt="" />
+				     		<img src="images/portfolio/modals/m-liberty.jpg" alt="Blocbit" />
 				     	</div>      	
 
 					   <div class="description-box">
 					      <h4>Blocbit</h4>		      
-					      <p>A blockchain is essentially a digital ledger of transactions that is duplicated and distributed across the entire network of computer systems on the blockchain. Each block in the chain contains a number of transactions, and every time a new transaction occurs on the blockchain, a record of that transaction is added to every participant’s ledger. The decentralised database managed by multiple participants is known as Distributed Ledger Technology (DLT). We make Applications to interact with DLT.</p>
+					      <p>A blockchain is essentially a digital ledger of transactions that is duplicated and distributed across the entire network of computer systems on the blockchain. Each block in the chain contains a number of transactions, and every time a new transaction occurs on the blockchain, a record of that transaction is added to every participant’s ledger. The decentralised database managed by multiple participants is known as Distributed Ledger Technology (DLT). We make applications that interact with DLT.</p>
 
-					      <div class="categories">Blockchain Security Dapps</div>			               
+					      <div class="categories">Blockchain Security dApps</div>			               
 					   </div>
 
 			         <div class="link-box">
@@ -617,12 +529,12 @@
 				   <div id="modal-02" class="popup-modal slider mfp-hide">	
 
 				     	<div class="media">
-				     		<img src="images/portfolio/modals/m-digi.jpg" alt="" />
+				     		<img src="images/portfolio/modals/m-digi.jpg" alt="Digitu" />
 				     	</div>      	
 
 					   <div class="description-box">
 					      <h4>Digitu</h4>		      
-					      <p>Digitu is an AI-powered, decentralised Progressive Web App distribution platform built for every language and region. Our mission is a minimal, open internet — accessible to all of humanity</p>
+					      <p>Digitu is an AI-powered, decentralised Progressive Web App distribution platform built for every language and region. Our mission is a minimal, open internet — accessible to all of humanity.</p>
 
 					      <div class="categories">Decentralised AI</div>			               
 					   </div>
@@ -632,87 +544,7 @@
 					      <a href="#" class="popup-modal-dismiss">Close</a>
 			         </div>		      
 
-				   </div> <!-- /modal-02 
-
-				   <div id="modal-03" class="popup-modal slider mfp-hide">	
-
-				     	<div class="media">
-				     		<img src="images/portfolio/modals/m-shutterbug.jpg" alt="" />
-				     	</div>      	
-
-					   <div class="description-box">
-					      <h4>Shutterbug</h4>		      
-					      <p>Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit.</p>
-
-					      <div class="categories">Web Design</div>			               
-					   </div>
-
-			         <div class="link-box">
-			            <a href="http://www.behance.net">Details</a>
-					      <a href="#" class="popup-modal-dismiss">Close</a>
-			         </div>		      
-
-				   </div> <!-- /modal-03 
-
-				   <div id="modal-04" class="popup-modal slider mfp-hide">	
-
-				     	<div class="media">
-				     		<img src="images/portfolio/modals/m-beetle.jpg" alt="" />
-				     	</div>      	
-
-					   <div class="description-box">
-					      <h4>Beetle</h4>		      
-					      <p>Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit.</p>
-
-					      <div class="categories">Branding</div>			               
-					   </div>
-
-			         <div class="link-box">
-			            <a href="http://www.behance.net">Details</a>
-					      <a href="#" class="popup-modal-dismiss">Close</a>
-			         </div>		      
-
-				   </div> <!-- /modal-04 
-
-				   <div id="modal-05" class="popup-modal slider mfp-hide">	
-
-				     	<div class="media">
-				     		<img src="images/portfolio/modals/m-lighthouse.jpg" alt="" />
-				     	</div>      	
-
-					   <div class="description-box">
-					      <h4>Lighthouse</h4>		      
-					      <p>Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit.</p>
-
-					      <div class="categories">Web Development</div>			               
-					   </div>
-
-			         <div class="link-box">
-			            <a href="http://www.behance.net">Details</a>
-					      <a href="#" class="popup-modal-dismiss">Close</a>
-			         </div>		      
-
-				   </div> <!-- /modal-05 
-
-				   <div id="modal-06" class="popup-modal slider mfp-hide">	
-
-				     	<div class="media">
-				     		<img src="images/portfolio/modals/m-salad.jpg" alt="" />
-				     	</div>      	
-
-					   <div class="description-box">
-					      <h4>Salad</h4>		      
-					      <p>Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit.</p>
-
-					      <div class="categories">Branding</div>			               
-					   </div>
-
-			         <div class="link-box">
-			            <a href="http://www.behance.net">Details</a>
-					      <a href="#" class="popup-modal-dismiss">Close</a>
-			         </div>		      
-
-				   </div> <!-- /modal-06 -->
+				   </div> <!-- /modal-02 -->
 
 
 				   <!-- modal popups - end
@@ -753,9 +585,9 @@
 
 	            <div class="service-content">	
 
-	            	 <h3>Infrastructure Baremetal & Cloud Architect</h3>
+	            	 <h3>Infrastructure Bare-Metal &amp; Cloud Architect</h3>
 
-		            <p class="desc">The biggest decision is whether to have a Cloud-based or in-house server infrastructure. While it may sound like a black-or-white selection, there are many things to consider. The first factor is how important uptime is to your business. Cloud solutions can be more expensive than an in-house server, but the benefits of being in the cloud can far outweigh the costs for some businesses</p>
+		            <p class="desc">Bare-metal and cloud infrastructure design, weighing uptime requirements, cost and in-house versus cloud trade-offs.</p>
 	         		
 	         	</div> 	         	 
 
@@ -769,7 +601,7 @@
 
 	            	<h3>Automation</h3>  
 
-		            <p class="desc">The dictionary defines automation as “the technique of making an apparatus, a process, or a system operate automatically.” ISA defines automation as "the creation and application of technology to monitor and control the production and delivery of products and services.” Using this definition, the automation profession includes “everyone involved in the creation and application of technology to monitor and control the production and delivery of products and services”; and the automation professional is “any individual involved in the creation and application of technology to monitor and control the production and delivery of products and services.”</p>
+		            <p class="desc">Infrastructure as Code, CI/CD pipelines and scripted automation (Terraform, Ansible, Helm, GitLab CI, Azure DevOps).</p>
 
 	            </div>	                          
 
@@ -781,9 +613,9 @@
 
 	            <div class="service-content">
 
-	            	<h3>Containerization</h3>
+	            	<h3>Containerisation</h3>
 
-		            <p class="desc">Containerization is defined as a form of operating system virtualization, through which applications are run in isolated user spaces called containers, all using the same shared operating system (OS). A container is essentially a fully packaged and portable computing environment with only what your app needs to run.</p> 
+		            <p class="desc">Container-based delivery on Kubernetes and Docker, packaged and deployed with Helm.</p> 
 	            </div> 	            	               
 
 			   </div> <!-- /service -->
@@ -794,9 +626,9 @@
 
 	            <div class="service-content">
 
-	            	<h3>Baremetal & Cloud Migration</h3>
+	            	<h3>Bare-Metal &amp; Cloud Migration</h3>
 
-		            <p class="desc">Moving workloads to the cloud requires a well-thought-out strategy that includes a complex combination of management and technology challenges as well as staff and resource realignment. There are choices in the type of migration to perform as well as the type of data that should move. It's important to consider, to name a few, the Applications type, cloud migration types and staff strengths before taking action.</p> 
+		            <p class="desc">Migration strategy that accounts for application types, migration approach, the data to move and staff strengths.</p> 
 
 	            </div>                
 
@@ -810,7 +642,7 @@
 
 	            	<h3>Security</h3>
 
-		            <p class="desc">Cloud computing is an external form of data storage and software delivery, which can make it seem less secure than local data hosting. Anyone with access to the server can view and use the stored data and applications in the cloud, wherever internet connection is available.With traditional IT infrastructure, you are responsible for the protection of your data, and it is easier to ensure that only approved personnel can access stored applications and data. Physically connected to your local network, data centres can be managed by in-house IT departments on a round-the-clock basis, but a significant amount of time and money is needed to ensure the right security strategies are implemented and data recovery systems are in place</p> 
+		            <p class="desc">Secure cloud and on-premises design, access control and data recovery, following cloud security best practices.</p> 
 
 	            </div>	               
 
@@ -824,7 +656,7 @@
 
 	            	 <h3>Consultancy</h3>
 
-		            <p class="desc">To carry out a project successfully, an IT consultant goes through several steps. They will begin by conducting interviews with certain employees within the client company, with the aim of collecting information and data. The second step consists of analyzing the collected data. Next, the IT consultant will discuss each subject with their in-house experts, and with the client, too, to formulate recommendations and action plans. Lastly, the IT consultant will hand over the results of their analyses and propose appropriate solutions.</p> 
+		            <p class="desc">Stakeholder interviews, analysis, recommendations and action plans, followed by a documented handover.</p> 
 	        			
 	            </div>	               
 
@@ -837,117 +669,7 @@
 	</section> <!-- /services -->	
 
 
-	<!-- stats Section
-   ================================================== -->
-	<section id="stats" class="count-up">
-
-		<div class="row">
-			<div class="col-twelve">
-
-				<div class="block-1-6 block-s-1-3 block-tab-1-2 block-mob-full stats-list">
-
-					<div class="bgrid stat">
-
-						<div class="icon-part">
-							<i class="icon-pencil-ruler"></i>
-						</div>
-
-						<h3 class="stat-count">
-							150
-						</h3>
-
-						<h5 class="stat-title">
-							Projects Completed
-						</h5>
-
-					</div> <!-- /stat -->					
-
-					<div class="bgrid stat">
-
-						<div class="icon-part">
-							<i class="icon-users"></i>
-						</div>
-
-						<h3 class="stat-count">
-							900
-						</h3>
-
-						<h5 class="stat-title">
-							Happy Clients
-						</h5>
-
-					</div> <!-- /stat -->
-
-					<div class="bgrid stat">
-
-						<div class="icon-part">
-							<i class="icon-badge"></i>
-						</div>
-
-						<h3 class="stat-count">
-							100
-						</h3>
-
-						<h5 class="stat-title">
-							Awards Received
-						</h5>
-
-					</div> <!-- /stat -->									
-
-					<div class="bgrid stat">
-
-						<div class="icon-part">
-							<i class="icon-light-bulb"></i>
-						</div>
-
-						<h3 class="stat-count">
-							1205
-						</h3>
-
-						<h5 class="stat-title">
-							Crazy Ideas
-						</h5>
-
-					</div> <!-- /stat -->
-
-					<div class="bgrid stat">
-
-						<div class="icon-part">
-							<i class="icon-cup"></i>
-						</div>
-
-						<h3 class="stat-count">
-							5500
-						</h3>
-
-						<h5 class="stat-title">
-							Coffee Cups
-						</h5>
-
-					</div> <!-- /stat -->
-
-					<div class="bgrid stat">
-
-						<div class="icon-part">
-							<i class="icon-clock"></i>
-						</div>
-
-						<h3 class="stat-count">
-							7200
-						</h3>
-
-						<h5 class="stat-title">
-							Hours
-						</h5>
-
-					</div> <!-- /stat -->
-
-				</div> <!-- /stats-list -->
-
-			</div> <!-- /twelve -->
-		</div> <!-- /row -->
-
-	</section> <!-- /stats -->
+	
 
 	
    <!-- contact
@@ -970,20 +692,20 @@
     <form id="contactForm" method="POST" action="https://formspree.io/f/mykrzyay">
       <fieldset>
         <div class="form-field">
-          <input name="name" type="text" id="contactName" placeholder="Name" minlength="2" required>
+          <input name="name" type="text" id="contactName" placeholder="Name" aria-label="Name" autocomplete="name" minlength="2" required>
         </div>
         <div class="form-field">
-          <input name="email" type="email" id="contactEmail" placeholder="Email" required>
+          <input name="email" type="email" id="contactEmail" placeholder="Email" aria-label="Email" autocomplete="email" required>
         </div>
         <div class="form-field">
-          <input name="subject" type="text" id="contactSubject" placeholder="Subject">
+          <input name="subject" type="text" id="contactSubject" placeholder="Subject" aria-label="Subject">
         </div>
         <div class="form-field">
-          <textarea name="message" id="contactMessage" placeholder="Message" rows="10" cols="50" required></textarea>
+          <textarea name="message" id="contactMessage" placeholder="Message" aria-label="Message" rows="10" cols="50" required></textarea>
         </div>
 
         <!-- honeypot spam trap: real users never fill this in -->
-        <input type="text" name="_gotcha" style="display:none">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 
 		 <!-- reCAPTCHA v2 
         <div class="form-field">
@@ -1020,9 +742,9 @@
      		<div class="col-six tab-full pull-right social">
 
      			<ul class="footer-social">        
-                   <li><a href="https://github.com/twistsmyth?tab=repositories"><i class="fa fa-github"></i></a></li>
-                   <li><a href="https://www.linkedin.com/in/sean-henning-7418b852/"><i class="fa fa-linkedin"></i></a></li>
-                   <li><a href="https://twitter.com/twistsmyth"><i class="fa fa-twitter"></i></a></li>
+                   <li><a href="https://github.com/twistsmyth?tab=repositories" aria-label="GitHub"><i class="fa fa-github"></i></a></li>
+                   <li><a href="https://www.linkedin.com/in/sean-henning-7418b852/" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a></li>
+                   <li><a href="https://twitter.com/twistsmyth" aria-label="Twitter"><i class="fa fa-twitter"></i></a></li>
 			   </ul> 
 	      		
 	      </div>
